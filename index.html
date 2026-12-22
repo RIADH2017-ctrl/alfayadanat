@@ -1,0 +1,1119 @@
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الفيضانات: المفاهيم، الأسباب، النتائج وسبل الحد من المخاطر | إعداد الأستاذ رياض سليمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            ocean: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+              950: '#082f49',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+
+    /* Animated wave hero background */
+    .hero-gradient {
+      background: linear-gradient(135deg, #082f49 0%, #0369a1 52%, #0284c7 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-pattern {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 32px -12px rgba(2, 132, 199, 0.18);
+    }
+
+    .citation-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.1rem 0.45rem;
+      border-radius: 9999px;
+      background-color: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      vertical-align: middle;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      margin-inline: 0.15rem;
+    }
+
+    .citation-badge:hover {
+      background-color: #0284c7;
+      color: #ffffff;
+      border-color: #0284c7;
+    }
+
+    .tab-btn.active {
+      background-color: #0284c7;
+      color: #ffffff;
+      box-shadow: 0 8px 18px -6px rgba(2, 132, 199, 0.5);
+    }
+
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Progress bar */
+    #readingProgress {
+      transition: width 0.1s linear;
+    }
+
+    @media print {
+      header, .no-print, #quiz-section button {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-ocean-200 selection:text-ocean-950">
+
+  <!-- Reading Progress Bar -->
+  <div class="fixed top-0 right-0 left-0 h-1 bg-slate-200/70 z-50 no-print">
+    <div id="readingProgress" class="h-full bg-gradient-to-l from-ocean-500 to-cyan-400 w-0"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ocean-600 to-ocean-800 text-white flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 15c2.483 0 4.345-1 6-3 1.655 2 3.517 3 6 3s4.345-1 6-3M3 19c2.483 0 4.345-1 6-3 1.655 2 3.517 3 6 3s4.345-1 6-3M7 9a5 5 0 019.9-1A3.5 3.5 0 0117.5 14H7a3 3 0 010-6z" />
+            </svg>
+          </div>
+          <div>
+            <span class="block text-base font-extrabold text-slate-900 leading-tight">درس الجغرافيا: الفيضانات</span>
+            <span class="block text-xs font-semibold text-ocean-700">إعداد الأستاذ رياض سليمي</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex items-center gap-1 text-sm font-bold text-slate-600">
+          <a href="#objectives" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">الأهداف</a>
+          <a href="#concepts" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">المفهوم والأنواع</a>
+          <a href="#causes" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">الأسباب</a>
+          <a href="#impacts" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">النتائج</a>
+          <a href="#mitigation" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">الحد من المخاطر</a>
+          <a href="#cases" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">تونس والعالم</a>
+          <a href="#quiz-section" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">التقييم</a>
+          <a href="#references" class="px-3 py-2 rounded-lg hover:bg-ocean-50 hover:text-ocean-700 transition">المصادر</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+            </svg>
+            طباعة الدرس
+          </button>
+          <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100" aria-label="فتح القائمة">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1 text-sm font-bold text-slate-700">
+      <a href="#objectives" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">الأهداف التعليمية</a>
+      <a href="#concepts" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">المفهوم والأنواع</a>
+      <a href="#causes" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">أسباب الفيضانات</a>
+      <a href="#impacts" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">النتائج والآثار</a>
+      <a href="#mitigation" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">وسائل الحد من المخاطر</a>
+      <a href="#cases" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">أمثلة من تونس والعالم</a>
+      <a href="#quiz-section" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">التقييم التفاعلي</a>
+      <a href="#references" class="block px-3 py-2 rounded-lg hover:bg-ocean-50">المراجع والمصادر</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero-gradient text-white">
+    <div class="hero-pattern">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 bg-white/15 backdrop-blur-md border border-white/25 rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold">
+              <span class="w-2 h-2 rounded-full bg-cyan-300 animate-pulse"></span>
+              <span>ملف تعليمي تفاعلي في الجغرافيا والوقاية من المخاطر الطبيعية</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight">
+              الفيضانات:
+              <span class="text-cyan-200 block sm:inline">فهم الظاهرة والحدّ من مخاطرها</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-ocean-100 leading-relaxed max-w-3xl">
+              تُعدّ الفيضانات أكثر الكوارث الطبيعية شيوعًا في العالم، وهي ظاهرة جغرافية ومناخية تتقاطع فيها العوامل الطبيعية مع التدخل البشري والتعمير العشوائي. يستعرض هذا الدرس مفهوم الظاهرة، أسبابها، تداعياتها، وسبل التوقّي منها، مدعومًا بدراسات حالة موثّقة من <strong>تونس</strong> و<strong>العالم</strong> ومصادر علمية دولية معتمدة.
+            </p>
+
+            <!-- Attribution & Meta Badges -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <div class="flex items-center gap-2.5 bg-white text-slate-900 rounded-2xl px-4 py-2.5 shadow-lg">
+                <div class="w-9 h-9 rounded-full bg-ocean-100 text-ocean-700 flex items-center justify-center font-black">
+                  رس
+                </div>
+                <div>
+                  <span class="block text-[11px] font-bold text-slate-500">إعداد الدرس</span>
+                  <span class="block text-sm font-extrabold text-slate-900">الأستاذ رياض سليمي</span>
+                </div>
+              </div>
+
+              <a href="#objectives" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-extrabold text-sm shadow-lg transition">
+                ابدأ تصفّح الدرس
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+              </a>
+
+              <a href="#quiz-section" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm transition">
+                انتقل إلى التقييم
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Key Facts Card -->
+          <div class="lg:col-span-4">
+            <div class="bg-white/10 backdrop-blur-lg border border-white/20 rounded-3xl p-6 space-y-4 shadow-2xl">
+              <h2 class="text-lg font-extrabold text-cyan-200 flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                بطاقة الدرس المنهجية
+              </h2>
+              <ul class="space-y-3 text-sm text-ocean-50">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-cyan-300 shrink-0"></span>
+                  <span><strong>المحور:</strong> المخاطر الطبيعية وإدارة الكوارث في الجغرافيا.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-cyan-300 shrink-0"></span>
+                  <span><strong>دراسات الحالة:</strong> فيضانات نابل (تونس 2018) وفيضانات باكستان (2022).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-cyan-300 shrink-0"></span>
+                  <span><strong>الموثوقية العلمية:</strong> مدعوم بتقارير منظمة الصحة العالمية، الاتحاد الدولي للصليب والهلال الأحمر، والبنك الدولي.</span>
+                </li>
+              </ul>
+              <div class="pt-3 border-t border-white/15 text-xs text-cyan-100/90 leading-relaxed">
+                <strong>ملاحظة منهجية:</strong> تمّ ربط المعطيات العلمية والإحصائية بمصادرها المباشرة، مع التحفّظ المنهجي تجاه الأرقام الأولية أو التقديرية التي تتفاوت بين التقارير الميدانية والتقييمات النهائية.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Wave SVG -->
+    <div class="leading-none -mb-px">
+      <svg viewBox="0 0 1440 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-10 sm:h-16">
+        <path d="M0 32L60 37.3C120 43 240 53 360 53.3C480 53 600 43 720 34.7C840 27 960 21 1080 24C1200 27 1320 37 1380 42.7L1440 48V70H1380C1320 70 1200 70 1080 70C960 70 840 70 720 70C600 70 480 70 360 70C240 70 120 70 60 70H0V32Z" fill="#f8fafc"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-20">
+
+    <!-- 1. Lesson Objectives -->
+    <section id="objectives" class="scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">أولًا • الإطار التربوي</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">أهداف الدرس</h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-xl">
+          في نهاية هذا الدرس، يكون المتعلّم قادرًا على استيعاب الأبعاد الجغرافية والبيئية والوقائية لظاهرة الفيضانات:
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm card-hover">
+          <div class="w-11 h-11 rounded-xl bg-ocean-100 text-ocean-700 flex items-center justify-center font-black text-lg mb-4">1</div>
+          <h3 class="font-extrabold text-slate-900 mb-2">تعريف الظاهرة وتمييز أنواعها</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">ضبط مفهوم الفيضان جغرافيًا، والتمييز بين الفيضانات النهرية والفجائية (السيول) والساحلية والحضرية.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm card-hover">
+          <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-black text-lg mb-4">2</div>
+          <h3 class="font-extrabold text-slate-900 mb-2">تفسير الأسباب الطبيعية والبشرية</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تحليل دور الأمطار الغزيرة والتغيّر المناخي، وتبيّن مسؤولية الإنسان في تفاقم الخطر عبر التوسع العمراني العشوائي.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm card-hover">
+          <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center font-black text-lg mb-4">3</div>
+          <h3 class="font-extrabold text-slate-900 mb-2">رصد النتائج ودراسة أمثلة واقعية</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">استخلاص الآثار البشرية والصحية والاقتصادية والبيئية من خلال أمثلة موثّقة في تونس (نابل 2018) والعالم (باكستان 2022).</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm card-hover">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-black text-lg mb-4">4</div>
+          <h3 class="font-extrabold text-slate-900 mb-2">تبنّي سلوكيات الوقاية والسلامة</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تعرّف وسائل التهيئة والإنذار المبكر، وتطبيق إرشادات السلامة المعتمدة قبل وأثناء وبعد حدوث الفيضان.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Concept & Types of Floods -->
+    <section id="concepts" class="scroll-mt-24">
+      <div class="mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">ثانيًا • المفاهيم الأساسية</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">مفهوم الفيضانات وأنواعها الرئيسية</h2>
+      </div>
+
+      <!-- Core Definition Box -->
+      <div class="bg-gradient-to-l from-ocean-50 via-white to-white border-r-4 border-ocean-600 rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 mb-8">
+        <h3 class="text-lg font-extrabold text-ocean-900 mb-3 flex items-center gap-2">
+          <svg class="w-5 h-5 text-ocean-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          تعريف الفيضان
+        </h3>
+        <p class="text-slate-700 leading-loose text-base">
+          <strong>الفيضان</strong> هو تدفّق أو غمر مؤقّت لمياه فائضة تغطّي أراضي تكون عادةً جافّة، وذلك عندما يتجاوز منسوب المياه قدرة المجاري المائية (الأودية والأنهار) أو شبكات التصريف أو التربة على استيعابها وتصريفها. وتُشير <strong>منظمة الصحة العالمية</strong> إلى أنّ الفيضانات تُمثّل أكثر أنواع الكوارث الطبيعية حدوثًا في العالم، وتنشأ غالبًا عن الأمطار الغزيرة أو الذوبان السريع للثلوج أو العواصف الساحلية
+          <a href="https://www.who.int/health-topics/floods#tab=tab_1" target="_blank" rel="noopener noreferrer" class="citation-badge" title="منظمة الصحة العالمية - موضوع الفيضانات">WHO ↗</a>.
+        </p>
+      </div>
+
+      <!-- Types Grid -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-hover">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold">الأكثر خطورة وسرعة</span>
+            <svg class="w-7 h-7 text-amber-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">الفيضانات الفجائية (السيول)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            تحدث خلال فترة وجيزة جدًا (دقائق إلى ساعات) إثر تساقط أمطار رعدية غزيرة ومُركّزة، فتندفع المياه بقوة عالية عبر الأودية والمنحدرات، وهو النمط السائد في المناخ المتوسطي وشبه الجاف كما في تونس
+            <a href="https://www.who.int/health-topics/floods#tab=tab_1" target="_blank" rel="noopener noreferrer" class="citation-badge">WHO ↗</a>.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-hover">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-ocean-100 text-ocean-800 text-xs font-extrabold">واسعة الامتداد</span>
+            <svg class="w-7 h-7 text-ocean-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 15c2.5 0 4.5-1 6-3 1.5 2 3.5 3 6 3s4.5-1 6-3M3 19c2.5 0 4.5-1 6-3 1.5 2 3.5 3 6 3s4.5-1 6-3" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">الفيضانات النهرية</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            تنتج عن ارتفاع تدريجي أو مستمر في منسوب الأنهار والأودية الكبرى بسبب أمطار موسمية طويلة أو ذوبان الجليد، ما يؤدي إلى تجاوز الضفاف وغمر السهول الفيضية المجاورة لمساحات شاسعة
+            <a href="https://www.who.int/health-topics/floods#tab=tab_1" target="_blank" rel="noopener noreferrer" class="citation-badge">WHO ↗</a>.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-hover">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-extrabold">ساحلية وحضرية</span>
+            <svg class="w-7 h-7 text-cyan-600" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">الفيضانات الساحلية والحضرية</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            تنشأ الساحلية عن الأعاصير والمدّ العاصفي أو التسونامي الذي يدفع مياه البحر نحو اليابسة، بينما تحدث الحضرية عندما تعجز شبكات تصريف مياه الأمطار في المدن عن استيعاب الجريان السطحي الكثيف.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Causes of Floods (Interactive Tabs + Visual Comparison) -->
+    <section id="causes" class="scroll-mt-24">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">ثالثًا • التفسير الجغرافي</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">أسباب الفيضانات: تفاعل الطبيعي والبشري</h2>
+        </div>
+
+        <!-- Tabs -->
+        <div class="inline-flex bg-slate-200/80 p-1 rounded-xl self-start">
+          <button type="button" onclick="switchCauseTab('natural')" id="tab-natural" class="tab-btn active px-4 py-2 rounded-lg text-sm font-bold transition">
+            الأسباب الطبيعية
+          </button>
+          <button type="button" onclick="switchCauseTab('human')" id="tab-human" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold text-slate-700 hover:text-slate-900 transition">
+            الأسباب البشرية
+          </button>
+        </div>
+      </div>
+
+      <!-- Natural Causes Panel -->
+      <div id="panel-natural" class="fade-in grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-ocean-50 text-ocean-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">غزارة الأمطار وعدم انتظامها</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تساقط كميات كبيرة من الأمطار في مدة زمنية قصيرة (أمطار رعدية طوفانية) أو استمرار الأمطار الموسمية لأسابيع، ما يفوق قدرة التربة على الامتصاص.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">التغيّر المناخي وذوبان الجليد</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">يُسهم الاحترار العالمي في زيادة تواتر وشدّة الظواهر المناخية المتطرّفة وتسريع ذوبان الثلوج والأنهار الجليدية، ما يرفع منسوب الأنهار فجأة <a href="https://www.who.int/europe/emergencies/situations/climate-crisis-extreme-weather/public-health-advice-on-protecting-your-health-before-during-and-after-floods" target="_blank" rel="noopener noreferrer" class="citation-badge">WHO Europe ↗</a>.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">طبيعة التضاريس والتربة</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تُسرّع المنحدرات الجبلية الشديدة والتربة غير النفاذة (الطينية أو الصخرية أو المشبعة مسبقًا بالماء) من الجريان السطحي نحو السهول والمنخفضات.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">العواصف الساحلية والمدّ البحري</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تُؤدي الرياح العاتية والأعاصير والمدّ العاصفي إلى ارتفاع مستوى سطح البحر وغمر المناطق الساحلية المنخفضة وإعاقة تصريف الأودية نحو البحر.</p>
+        </div>
+      </div>
+
+      <!-- Human Causes Panel -->
+      <div id="panel-human" class="hidden fade-in grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">التوسّع العمراني في مجاري الأودية</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">البناء العشوائي وغير المخطّط داخل السهول الفيضية وضفاف الأودية يُضيّق المسالك الطبيعية للمياه ويضع السكان في مسار السيول المباشر.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2 1 3 3 3h10c2 0 3-1 3-3V7c0-2-1-3-3-3H7c-2 0-3 1-3 3z" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">تغطية التربة بالإسمنت والإسفلت</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تحويل الأراضي الزراعية والمساحات الخضراء إلى سطوح صمّاء غير نفاذة يمنع تسرب المياه إلى الباطن ويُضاعف حجم وسرعة الجريان السطحي.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22v-8m0 0l-4-4m4 4l4-4M5 10a7 7 0 0114 0" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">إزالة الغابات وتدهور الغطاء النباتي</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">يُضعف اجتثاث الغابات والرعي الجائر تثبيت التربة، فيزداد انجراف الأتربة والوحل الذي يردم السدود ومجاري الأودية ويُقلّص طاقة استيعابها.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+          </div>
+          <h3 class="font-extrabold text-slate-900 mb-2">انسداد شبكات التصريف والأودية</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">تراكم النفايات الصلبة ومخلّفات البناء داخل البالوعات والقنوات، مع ضعف الصيانة الدورية، يؤدي إلى شلل شبكات تصريف مياه الأمطار.</p>
+        </div>
+      </div>
+
+      <!-- Visual Diagram: Natural vs Urbanized Soil -->
+      <div class="mt-8 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <h3 class="text-base font-extrabold text-slate-900 mb-4 flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-ocean-600"></span>
+          رسم توضيحي: كيف يُفاقم التعمير العشوائي خطر الفيضان؟
+        </h3>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="rounded-xl bg-emerald-50/70 border border-emerald-200 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-extrabold text-emerald-900 text-sm">وسط طبيعي (غطاء نباتي وتربة نفاذة)</span>
+              <span class="text-xs font-bold bg-emerald-200 text-emerald-900 px-2.5 py-0.5 rounded-full">جريان سطحي منخفض</span>
+            </div>
+            <div class="space-y-2 text-xs text-emerald-950/90">
+              <div class="w-full bg-emerald-200/70 rounded-full h-3 overflow-hidden">
+                <div class="bg-emerald-600 h-3 rounded-full" style="width: 75%"></div>
+              </div>
+              <p>يمتص الغطاء النباتي والتربة جزءًا كبيرًا من مياه الأمطار نحو المياه الجوفية، ما يُبطئ وصول المياه إلى الأودية ويُقلّل ذروة الفيضان.</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-rose-50/70 border border-rose-200 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-extrabold text-rose-900 text-sm">وسط حضري كثيف (إسفلت وإسمنت)</span>
+              <span class="text-xs font-bold bg-rose-200 text-rose-900 px-2.5 py-0.5 rounded-full">جريان سطحي مرتفع وسريع</span>
+            </div>
+            <div class="space-y-2 text-xs text-rose-950/90">
+              <div class="w-full bg-rose-200/70 rounded-full h-3 overflow-hidden">
+                <div class="bg-rose-600 h-3 rounded-full" style="width: 90%"></div>
+              </div>
+              <p>تمنع السطوح الصمّاء تسرّب المياه، فتتدفق بغزارة وسرعة نحو الشوارع والمناطق المنخفضة، متجاوزةً قدرة قنوات التصريف.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Impacts & Consequences -->
+    <section id="impacts" class="scroll-mt-24">
+      <div class="mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">رابعًا • التداعيات</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">نتائج وآثار الفيضانات</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Human & Health -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-hover">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">النتائج البشرية والصحية</h3>
+              <span class="text-xs text-slate-500">مباشرة وطويلة المدى</span>
+            </div>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed list-disc pr-5">
+            <li>خسائر في الأرواح (الغرق يُعدّ سببًا رئيسيًا للوفيات أثناء الفيضانات) وإصابات بدنية وصدمات نفسية ونزوح آلاف الأسر <a href="https://www.who.int/health-topics/floods#tab=tab_1" target="_blank" rel="noopener noreferrer" class="citation-badge">WHO ↗</a>.</li>
+            <li>انتشار الأمراض المنقولة بالمياه الملوّثة (مثل الإسهال الحاد والكوليرا والتيفوئيد) والأمراض المنقولة بالنواقل (كالبعوض بعد ركود المياه) <a href="https://www.who.int/health-topics/floods#tab=tab_1" target="_blank" rel="noopener noreferrer" class="citation-badge">WHO ↗</a>.</li>
+            <li>انقطاع الخدمات الصحية وتضرّر المستشفيات وصعوبة الوصول إلى الأدوية ومياه الشرب الآمنة.</li>
+          </ul>
+        </div>
+
+        <!-- Economic & Infrastructure -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-hover">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">النتائج الاقتصادية والمادية</h3>
+              <span class="text-xs text-slate-500">البنية التحتية والإنتاج</span>
+            </div>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed list-disc pr-5">
+            <li>تدمير المساكن والمؤسسات التعليمية، وانهيار الجسور والطرقات وشبكات الكهرباء والاتصالات.</li>
+            <li>إتلاف المحاصيل الزراعية ونفوق الماشية، ما يهدّد الأمن الغذائي ويفقد المزارعين مصادر رزقهم.</li>
+            <li>تعطّل النشاط الصناعي والتجاري والسياحي، وارتفاع كلفة الإغاثة وإعادة الإعمار على ميزانية الدولة.</li>
+          </ul>
+        </div>
+
+        <!-- Environmental -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm card-hover md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-extrabold text-slate-900">النتائج البيئية والمجالية</h3>
+              <span class="text-xs text-slate-500">تأثيرات سلبية مع استثناء بيئي محدود</span>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 text-sm text-slate-600 leading-relaxed">
+            <ul class="space-y-2 list-disc pr-5">
+              <li>انجراف التربة الخصبة وتعرية المنحدرات وترسّب الأوحال في السدود والمناطق المنخفضة.</li>
+              <li>تلوّث مصادر المياه الجوفية والسطحية بسبب اختلاط مياه الفيضان بمياه الصرف الصحي والمواد الكيميائية والوقود <a href="https://www.who.int/europe/emergencies/situations/climate-crisis-extreme-weather/public-health-advice-on-protecting-your-health-before-during-and-after-floods" target="_blank" rel="noopener noreferrer" class="citation-badge">WHO Europe ↗</a>.</li>
+            </ul>
+            <div class="bg-ocean-50/70 rounded-xl p-4 border border-ocean-100">
+              <span class="block text-xs font-extrabold text-ocean-800 mb-1">إشارة جغرافية متوازنة:</span>
+              <p class="text-xs text-slate-700 leading-relaxed">
+                في بعض النظم البيئية الطبيعية (خارج التجمعات السكنية)، قد تُسهم الفيضانات المعتدلة والمنتظمة في تغذية الموائد المائية الجوفية وإخصاب بعض السهول بالطمي، غير أنّ الفيضانات العنيفة والمفاجئة في المناطق المأهولة تبقى ذات آثار مدمّرة غالبًا.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Mitigation & Safety Guidelines -->
+    <section id="mitigation" class="scroll-mt-24">
+      <div class="mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">خامسًا • الوقاية وإدارة المخاطر</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">وسائل الحد من مخاطر الفيضانات وإرشادات السلامة</h2>
+      </div>
+
+      <!-- Institutional & Structural Measures -->
+      <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-extrabold text-ocean-900 mb-4 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-ocean-100 text-ocean-700 flex items-center justify-center text-sm font-black">أ</span>
+            التدابير الهيكلية والتهيئة العمرانية
+          </h3>
+          <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+            <li class="flex items-start gap-2.5"><span class="text-ocean-600 font-black">•</span><span>بناء السدود والبحيرات الجبلية والحواجز الوقائية لتنظيم تدفّق الأودية وتخفيف ذروة السيول.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-ocean-600 font-black">•</span><span>جهر الأودية وتنظيف قنوات تصريف مياه الأمطار والبالوعات دوريًا قبل مواسم الأمطار.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-ocean-600 font-black">•</span><span>تطبيق قوانين التهيئة الترابية بصرامة، ومنع البناء في مجاري الأودية والسهول الفيضية.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-ocean-600 font-black">•</span><span>التشجير واستعادة الغطاء النباتي ومناطق الامتصاص الطبيعية (المدن الإسفنجية والمساحات الخضراء).</span></li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="text-lg font-extrabold text-ocean-900 mb-4 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm font-black">ب</span>
+            التدابير غير الهيكلية والإنذار المبكر
+          </h3>
+          <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-black">•</span><span>تطوير شبكات الرصد الجوي والهيدرولوجي وأنظمة الإنذار المبكر لإبلاغ السكان قبل وصول السيول.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-black">•</span><span>إعداد خرائط المناطق المهدّدة بالفيضانات ومخطّطات إجلاء وإيواء واضحة ومُحدّثة.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-black">•</span><span>التوعية المدرسية والمجتمعية بسلوكيات السلامة، والتنسيق بين الحماية المدنية والسلطات المحلية والهلال الأحمر.</span></li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-black">•</span><span>تأمين الممتلكات وتجهيز فرق التدخّل السريع والمخزونات الطبية والإغاثية.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- WHO Interactive Safety Protocol (Before / During / After) -->
+      <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-cyan-300">إرشادات السلامة الصحية والوقائية (قبل، أثناء، وبعد الفيضان)</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">
+              مُستخلصة من إرشادات منظمة الصحة العالمية لحماية الصحة العامة أثناء الفيضانات
+              <a href="https://www.who.int/europe/emergencies/situations/climate-crisis-extreme-weather/public-health-advice-on-protecting-your-health-before-during-and-after-floods" target="_blank" rel="noopener noreferrer" class="underline text-cyan-300 hover:text-white font-bold">رابط الإرشادات الرسمية ↗</a>
+            </p>
+          </div>
+
+          <div class="inline-flex bg-slate-800 p-1 rounded-xl self-start">
+            <button type="button" onclick="switchSafetyTab('before')" id="safety-btn-before" class="tab-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition">قبل الفيضان</button>
+            <button type="button" onclick="switchSafetyTab('during')" id="safety-btn-during" class="tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition">أثناء الفيضان</button>
+            <button type="button" onclick="switchSafetyTab('after')" id="safety-btn-after" class="tab-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition">بعد الفيضان</button>
+          </div>
+        </div>
+
+        <div id="safety-panel-before" class="fade-in grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-cyan-300 font-extrabold text-sm block mb-1">1. متابعة النشرات والتحذيرات</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">متابعة نشرات الأرصاد الجوية وتعليمات السلطات المحلية، ومعرفة ما إذا كان المسكن في منطقة معرّضة للغمر.</p>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-cyan-300 font-extrabold text-sm block mb-1">2. تجهيز حقيبة الطوارئ</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">إعداد حقيبة تحتوي على مياه شرب آمنة، أغذية غير قابلة للتلف، أدوية ضرورية، مصباح يدوي، ووثائق رسمية في غلاف مقاوم للماء.</p>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-cyan-300 font-extrabold text-sm block mb-1">3. وضع خطة إخلاء عائلية</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">تحديد نقاط التجمّع الآمنة والطرق المرتفعة، ومعرفة كيفية قطع التيار الكهربائي والغاز والماء عند الضرورة.</p>
+          </div>
+        </div>
+
+        <div id="safety-panel-during" class="hidden fade-in grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-amber-300 font-extrabold text-sm block mb-1">1. تجنّب المشي أو القيادة في المياه</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">عدم المجازفة بعبور الأودية أو الشوارع المغمورة سيرًا أو بالسيارة؛ فالتيارات القوية والحفر المخفية قد تجرف الأشخاص والمركبات.</p>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-amber-300 font-extrabold text-sm block mb-1">2. اللجوء إلى المرتفعات والطوابق العليا</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">الانتقال فورًا إلى مناطق مرتفعة عند صدور أوامر الإخلاء، والابتعاد عن الأعمدة والأسلاك الكهربائية المبلّلة لتجنّب الصعق.</p>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-amber-300 font-extrabold text-sm block mb-1">3. الوقاية من التلوّث</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">تجنّب ملامسة مياه الفيضانات قدر الإمكان لاحتمال تلوثها بمياه الصرف الصحي والمواد السامة، والاقتصار على مياه شرب موثوقة.</p>
+          </div>
+        </div>
+
+        <div id="safety-panel-after" class="hidden fade-in grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-emerald-300 font-extrabold text-sm block mb-1">1. العودة الآمنة وفحص المبنى</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">عدم العودة إلى المنزل إلا بعد إعلان السلطات سلامة الوضع، والتأكد من سلامة التوصيلات الكهربائية والغاز قبل تشغيلها.</p>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-emerald-300 font-extrabold text-sm block mb-1">2. سلامة المياه والغذاء</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">التخلّص من الأطعمة التي لامستها مياه الفيضانات، وغلي أو تعقيم مياه الشرب إذا وُجد شكّ في تلوّث الشبكة.</p>
+          </div>
+          <div class="bg-white/10 border border-white/10 rounded-2xl p-4">
+            <span class="text-emerald-300 font-extrabold text-sm block mb-1">3. التنظيف الصحي ومقاومة العفن</span>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">تنظيف وتطهير الأسطح بارتداء قفازات وأحذية واقية، وتجفيف المسكن جيدًا لمنع نمو العفن وتكاثر الحشرات، وطلب الرعاية الطبية عند ظهور أعراض مرضية.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Case Studies: Tunisia & The World -->
+    <section id="cases" class="scroll-mt-24">
+      <div class="mb-8">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">سادسًا • دراسات حالة موثّقة</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">أمثلة من تونس والعالم</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- Tunisia Case Study: Nabeul 2018 -->
+        <article class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+          <div class="bg-gradient-to-l from-rose-700 to-rose-600 text-white p-6">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-extrabold bg-white/20 px-3 py-1 rounded-full">مثال وطني • تونس</span>
+              <span class="text-xs font-bold text-rose-100">سبتمبر 2018</span>
+            </div>
+            <h3 class="text-2xl font-black">فيضانات ولاية نابل (الوطن القبلي) 2018</h3>
+          </div>
+
+          <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
+            <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+              <p>
+                شهدت ولاية نابل يوم <strong>22 سبتمبر 2018</strong> تساقطات مطرية رعدية استثنائية في مدة وجيزة أدّت إلى حدوث <strong>فيضانات فجائية (سيول)</strong> اجتاحت عدّة معتمديات (من بينها نابل، دار شعبان الفهري، بني خلاد، قربة، منزل بوزلفة، تاكلسة، وسليمان)
+                <a href="https://reliefweb.int/report/tunisia/tunisia-flash-floods-emergency-plan-action-dref-n-mdrtn008" target="_blank" rel="noopener noreferrer" class="citation-badge">IFRC / ReliefWeb ↗</a>.
+              </p>
+
+              <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-2">
+                <h4 class="font-extrabold text-slate-900 text-xs uppercase">أبرز العوامل والآثار الموثّقة في تقرير الطوارئ (DREF):</h4>
+                <ul class="list-disc pr-5 space-y-1.5 text-xs sm:text-sm">
+                  <li><strong>الأسباب:</strong> أمطار طوفانية شديدة الغزارة في وقت قصير، تفاقمت آثارها بسبب ضعف تصريف المياه وامتلاء الأودية والتعمير القريب من المسالك المائية.</li>
+                  <li><strong>الخسائر:</strong> تسجيل وفيات وتضرّر مئات المساكن والبنية التحتية (طرقات وجسور وشبكات)، إلى جانب أضرار لحقت بالقطاع الفلاحي والمحلات التجارية، ما استدعى تدخّل الهلال الأحمر التونسي والسلطات المحلية لتقديم الإغاثة العاجلة <a href="https://reliefweb.int/report/tunisia/tunisia-flash-floods-emergency-plan-action-dref-n-mdrtn008" target="_blank" rel="noopener noreferrer" class="citation-badge">IFRC 2018 ↗</a>.</li>
+                </ul>
+              </div>
+
+              <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-900 leading-relaxed">
+                <strong>تحفّظ منهجي حول الأرقام:</strong> تختلف بعض الإحصاءات التفصيلية (مثل كمية الأمطار الدقيقة في كل محطة أو الكلفة المالية النهائية للأضرار) بين خطة الطوارئ الأولية الصادرة مباشرة بعد الحدث (تقرير IFRC DREF) والتقييمات الوطنية اللاحقة؛ لذا يُكتفى هنا بالمعطيات المؤكّدة دون الجزم بأرقام غير مُحَقّقة.
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100">
+              <a href="https://reliefweb.int/report/tunisia/tunisia-flash-floods-emergency-plan-action-dref-n-mdrtn008" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-extrabold text-ocean-700 hover:text-ocean-900">
+                الاطلاع على تقرير الاتحاد الدولي للصليب والهلال الأحمر (ReliefWeb)
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- World Case Study: Pakistan 2022 -->
+        <article class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+          <div class="bg-gradient-to-l from-ocean-800 to-ocean-600 text-white p-6">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-extrabold bg-white/20 px-3 py-1 rounded-full">مثال عالمي • آسيا</span>
+              <span class="text-xs font-bold text-ocean-100">صيف 2022</span>
+            </div>
+            <h3 class="text-2xl font-black">فيضانات باكستان الكبرى 2022</h3>
+          </div>
+
+          <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
+            <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+              <p>
+                تعرّضت باكستان بين جوان وأكتوبر 2022 لواحدة من أشدّ كوارث الفيضانات في التاريخ الحديث، نتيجة <strong>أمطار موسمية غير مسبوقة</strong> تزامنت مع <strong>ذوبان متسارع للأنهار الجليدية</strong> في الشمال، ما أدّى إلى غمر مساحات شاسعة تُقدّر بنحو ثلث مساحة البلاد
+                <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099910201032325572" target="_blank" rel="noopener noreferrer" class="citation-badge">World Bank 2022 ↗</a>.
+              </p>
+
+              <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-2">
+                <h4 class="font-extrabold text-slate-900 text-xs uppercase">معطيات من تقييم الاحتياجات بعد الكارثة (البنك الدولي وشركاؤه):</h4>
+                <ul class="list-disc pr-5 space-y-1.5 text-xs sm:text-sm">
+                  <li><strong>التأثير البشري:</strong> تضرّر عشرات الملايين من السكان (قُدّر بنحو 33 مليون شخص) مع نزوح ملايين الأسر وتضرّر واسع للمساكن والمدارس والمرافق الصحية.</li>
+                  <li><strong>الأضرار الاقتصادية:</strong> قدّر التقييم المشترك (PDNA) إجمالي الأضرار والخسائر الاقتصادية بما يتجاوز <strong>30 مليار دولار أمريكي</strong>، فيما قُدّرت احتياجات التعافي وإعادة الإعمار بأكثر من <strong>16 مليار دولار</strong> <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099910201032325572" target="_blank" rel="noopener noreferrer" class="citation-badge">World Bank ↗</a>.</li>
+                </ul>
+              </div>
+
+              <div class="bg-ocean-50 border border-ocean-200 rounded-xl p-3.5 text-xs text-ocean-900 leading-relaxed">
+                <strong>الدرس الجغرافي المستفاد:</strong> تُبرز حالة باكستان الارتباط الوثيق بين التغيّر المناخي العالمي وهشاشة البنى التحتية في البلدان النامية، وتؤكد الحاجة إلى استثمارات استباقية في التكيّف والإنذار المبكر.
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100">
+              <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099910201032325572" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-extrabold text-ocean-700 hover:text-ocean-900">
+                الاطلاع على تقييم البنك الدولي (Pakistan Floods 2022 PDNA)
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Interactive Quiz / Evaluation -->
+    <section id="quiz-section" class="scroll-mt-24">
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-10">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-slate-100">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">سابعًا • التقييم التكويني</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">اختبر مكتسباتك حول درس الفيضانات</h2>
+            <p class="text-sm text-slate-600 mt-1">أجب عن الأسئلة التالية ثم اضغط على «تصحيح الإجابات» للحصول على نتيجتك والتغذية الراجعة الفورية.</p>
+          </div>
+          <div id="scoreBadge" class="hidden px-5 py-3 rounded-2xl bg-ocean-50 border border-ocean-200 text-ocean-900 font-extrabold text-center">
+            النتيجة: <span id="scoreValue">0</span> / 5
+          </div>
+        </div>
+
+        <form id="quizForm" class="space-y-6">
+          <!-- Q1 -->
+          <div class="quiz-item p-5 rounded-2xl bg-slate-50 border border-slate-200" data-answer="b">
+            <p class="font-extrabold text-slate-900 mb-3">1. ما نوع الفيضانات التي تحدث خلال مدة قصيرة جدًا إثر أمطار رعدية غزيرة، كما حصل في نابل (تونس) سنة 2018؟</p>
+            <div class="grid sm:grid-cols-2 gap-2.5 text-sm">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q1" value="a" class="accent-ocean-600" />
+                <span>الفيضانات الساحلية الناتجة عن المدّ البحري</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q1" value="b" class="accent-ocean-600" />
+                <span>الفيضانات الفجائية (السيول)</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q1" value="c" class="accent-ocean-600" />
+                <span>فيضانات ذوبان الأنهار الجليدية</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q1" value="d" class="accent-ocean-600" />
+                <span>الفيضانات الموسمية البطيئة</span>
+              </label>
+            </div>
+            <p class="feedback hidden mt-3 text-xs font-bold"></p>
+          </div>
+
+          <!-- Q2 -->
+          <div class="quiz-item p-5 rounded-2xl bg-slate-50 border border-slate-200" data-answer="c">
+            <p class="font-extrabold text-slate-900 mb-3">2. أيّ من العوامل التالية يُصنّف ضمن الأسباب البشرية التي تُفاقم خطر الفيضانات في المدن؟</p>
+            <div class="grid sm:grid-cols-2 gap-2.5 text-sm">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q2" value="a" class="accent-ocean-600" />
+                <span>انحدار التضاريس الجبلية</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q2" value="b" class="accent-ocean-600" />
+                <span>تساقط الأمطار الموسمية الغزيرة</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q2" value="c" class="accent-ocean-600" />
+                <span>البناء في مجاري الأودية وتغطية التربة بالإسفلت</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q2" value="d" class="accent-ocean-600" />
+                <span>حدوث العواصف المدارية في المحيطات</span>
+              </label>
+            </div>
+            <p class="feedback hidden mt-3 text-xs font-bold"></p>
+          </div>
+
+          <!-- Q3 -->
+          <div class="quiz-item p-5 rounded-2xl bg-slate-50 border border-slate-200" data-answer="a">
+            <p class="font-extrabold text-slate-900 mb-3">3. وفقًا لمنظمة الصحة العالمية، ما أبرز المخاطر الصحية المباشرة وغير المباشرة للفيضانات؟</p>
+            <div class="grid sm:grid-cols-2 gap-2.5 text-sm">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q3" value="a" class="accent-ocean-600" />
+                <span>الغرق والإصابات وانتشار الأمراض المنقولة بالمياه والنواقل</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q3" value="b" class="accent-ocean-600" />
+                <span>زيادة نقاء مياه الشرب في الشبكات الحضرية</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q3" value="c" class="accent-ocean-600" />
+                <span>انعدام أي تأثير على المرافق الصحية والأدوية</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q3" value="d" class="accent-ocean-600" />
+                <span>تقتصر الآثار على الخسائر المادية فقط</span>
+              </label>
+            </div>
+            <p class="feedback hidden mt-3 text-xs font-bold"></p>
+          </div>
+
+          <!-- Q4 -->
+          <div class="quiz-item p-5 rounded-2xl bg-slate-50 border border-slate-200" data-answer="d">
+            <p class="font-extrabold text-slate-900 mb-3">4. ما السلوك الصحيح الواجب اتّباعه أثناء حدوث الفيضان حسب إرشادات السلامة؟</p>
+            <div class="grid sm:grid-cols-2 gap-2.5 text-sm">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q4" value="a" class="accent-ocean-600" />
+                <span>عبور الوادي بالسيارة بسرعة قبل ارتفاع المياه أكثر</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q4" value="b" class="accent-ocean-600" />
+                <span>النزول إلى الطوابق السفلية والأقبية للاحتماء</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q4" value="c" class="accent-ocean-600" />
+                <span>استعمال مياه الفيضان في التنظيف المنزلي دون وقاية</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q4" value="d" class="accent-ocean-600" />
+                <span>تجنّب المشي أو القيادة في المياه واللجوء إلى مناطق مرتفعة</span>
+              </label>
+            </div>
+            <p class="feedback hidden mt-3 text-xs font-bold"></p>
+          </div>
+
+          <!-- Q5 -->
+          <div class="quiz-item p-5 rounded-2xl bg-slate-50 border border-slate-200" data-answer="b">
+            <p class="font-extrabold text-slate-900 mb-3">5. ما السببان الطبيعيان الرئيسيان اللذان تضافرا لإحداث فيضانات باكستان الكبرى سنة 2022؟</p>
+            <div class="grid sm:grid-cols-2 gap-2.5 text-sm">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q5" value="a" class="accent-ocean-600" />
+                <span>تسونامي بحري وزلزال بركاني</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q5" value="b" class="accent-ocean-600" />
+                <span>أمطار موسمية غير مسبوقة وذوبان متسارع للأنهار الجليدية</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q5" value="c" class="accent-ocean-600" />
+                <span>عواصف رملية وجفاف ممتد فقط</span>
+              </label>
+              <label class="flex items-center gap-2.5 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-ocean-400">
+                <input type="radio" name="q5" value="d" class="accent-ocean-600" />
+                <span>ارتفاع المدّ الشتوي في البحر المتوسط</span>
+              </label>
+            </div>
+            <p class="feedback hidden mt-3 text-xs font-bold"></p>
+          </div>
+
+          <!-- Quiz Controls -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button type="button" onclick="gradeQuiz()" class="px-6 py-3 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white font-extrabold text-sm shadow-md transition">
+              تصحيح الإجابات
+            </button>
+            <button type="button" onclick="resetQuiz()" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">
+              إعادة المحاولة
+            </button>
+            <span id="quizMessage" class="text-sm font-bold text-slate-700"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. Verified Scientific & Geographical References -->
+    <section id="references" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 bg-ocean-100 px-3 py-1 rounded-full">ثامنًا • التوثيق العلمي</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">المراجع والمصادر الجغرافية والعلمية الموثّقة</h2>
+        <p class="text-sm text-slate-600 mt-1">روابط مباشرة إلى التقارير والمصادر الدولية المعتمدة في إعداد وتوثيق معطيات هذا الدرس:</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4">
+        <a href="https://www.who.int/health-topics/floods#tab=tab_1" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-5 border border-slate-200 hover:border-ocean-400 shadow-sm transition flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-ocean-50 text-ocean-700 flex items-center justify-center font-black shrink-0 group-hover:bg-ocean-600 group-hover:text-white transition">1</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 group-hover:text-ocean-700 transition">منظمة الصحة العالمية (WHO) — موضوع الفيضانات</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">تعريف الفيضانات وأنواعها (الفجائية والنهرية والساحلية) وتأثيراتها الصحية المباشرة وغير المباشرة.</p>
+            <span class="inline-block mt-2 text-xs font-bold text-ocean-600 break-all">who.int/health-topics/floods ↗</span>
+          </div>
+        </a>
+
+        <a href="https://www.who.int/europe/emergencies/situations/climate-crisis-extreme-weather/public-health-advice-on-protecting-your-health-before-during-and-after-floods" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-5 border border-slate-200 hover:border-ocean-400 shadow-sm transition flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-ocean-50 text-ocean-700 flex items-center justify-center font-black shrink-0 group-hover:bg-ocean-600 group-hover:text-white transition">2</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 group-hover:text-ocean-700 transition">منظمة الصحة العالمية (المكتب الإقليمي لأوروبا) — إرشادات السلامة</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">نصائح الصحة العامة لحماية الأفراد والأسر قبل وأثناء وبعد حدوث الفيضانات في سياق الطقس المتطرّف.</p>
+            <span class="inline-block mt-2 text-xs font-bold text-ocean-600 break-all">who.int/europe/.../before-during-and-after-floods ↗</span>
+          </div>
+        </a>
+
+        <a href="https://reliefweb.int/report/tunisia/tunisia-flash-floods-emergency-plan-action-dref-n-mdrtn008" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-5 border border-slate-200 hover:border-ocean-400 shadow-sm transition flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-700 flex items-center justify-center font-black shrink-0 group-hover:bg-rose-600 group-hover:text-white transition">3</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 group-hover:text-ocean-700 transition">الاتحاد الدولي لجمعيات الصليب الأحمر والهلال الأحمر (IFRC / ReliefWeb)</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">خطة عمل الطوارئ (DREF n° MDRTN008) حول الفيضانات الفجائية في نابل بتونس (سبتمبر 2018).</p>
+            <span class="inline-block mt-2 text-xs font-bold text-ocean-600 break-all">reliefweb.int/report/tunisia/...mdrtn008 ↗</span>
+          </div>
+        </a>
+
+        <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099910201032325572" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-5 border border-slate-200 hover:border-ocean-400 shadow-sm transition flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center font-black shrink-0 group-hover:bg-emerald-600 group-hover:text-white transition">4</div>
+          <div>
+            <h3 class="font-extrabold text-slate-900 group-hover:text-ocean-700 transition">البنك الدولي (World Bank) — تقييم فيضانات باكستان 2022</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">تقييم الاحتياجات بعد الكارثة (PDNA) لفيضانات باكستان 2022: الأضرار والخسائر الاقتصادية واحتياجات إعادة الإعمار.</p>
+            <span class="inline-block mt-2 text-xs font-bold text-ocean-600 break-all">documents.worldbank.org/.../099910201032325572 ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-300 mt-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-center md:text-right">
+          <p class="text-white font-extrabold text-base">صفحة تعليمية حول الفيضانات • مادة الجغرافيا</p>
+          <p class="text-sm text-cyan-300 font-bold mt-1">إعداد الدرس: الأستاذ رياض سليمي</p>
+        </div>
+        <div class="text-xs text-slate-400 text-center md:text-left">
+          <p>محتوى تربوي موثّق بمصادر دولية مفتوحة لأغراض التعليم والتوعية بالوقاية من المخاطر الطبيعية.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Reading progress bar
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('readingProgress').style.width = `${progress}%`;
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Causes tabs
+    function switchCauseTab(type) {
+      const naturalPanel = document.getElementById('panel-natural');
+      const humanPanel = document.getElementById('panel-human');
+      const naturalBtn = document.getElementById('tab-natural');
+      const humanBtn = document.getElementById('tab-human');
+
+      if (type === 'natural') {
+        naturalPanel.classList.remove('hidden');
+        humanPanel.classList.add('hidden');
+        naturalBtn.classList.add('active');
+        humanBtn.classList.remove('active');
+      } else {
+        humanPanel.classList.remove('hidden');
+        naturalPanel.classList.add('hidden');
+        humanBtn.classList.add('active');
+        naturalBtn.classList.remove('active');
+      }
+    }
+
+    // Safety protocol tabs
+    function switchSafetyTab(phase) {
+      ['before', 'during', 'after'].forEach(p => {
+        const panel = document.getElementById(`safety-panel-${p}`);
+        const btn = document.getElementById(`safety-btn-${p}`);
+        if (p === phase) {
+          panel.classList.remove('hidden');
+          btn.classList.add('active');
+          btn.classList.remove('text-slate-300');
+        } else {
+          panel.classList.add('hidden');
+          btn.classList.remove('active');
+          btn.classList.add('text-slate-300');
+        }
+      });
+    }
+
+    // Quiz Grading
+    const explanations = {
+      q1: 'صحيح! الفيضانات الفجائية (السيول) تنشأ بسرعة كبيرة إثر أمطار رعدية غزيرة، وهو ما شهدته ولاية نابل في سبتمبر 2018.',
+      q2: 'صحيح! التوسع العمراني في مجاري الأودية وتغطية التربة بالإسمنت والإسفلت يضاعفان الجريان السطحي ويفاقمان خطر الغمر.',
+      q3: 'صحيح! تؤكد منظمة الصحة العالمية أن الغرق والإصابات والأمراض المنقولة بالمياه الملوّثة والنواقل هي أبرز المخاطر الصحية.',
+      q4: 'صحيح! عدم عبور المياه الجارية واللجوء إلى المرتفعات والطوابق العليا هما أهم قاعدتين للسلامة أثناء الفيضان.',
+      q5: 'صحيح! تضافرت الأمطار الموسمية الاستثنائية مع الذوبان المتسارع للأنهار الجليدية لإحداث فيضانات باكستان 2022.'
+    };
+
+    function gradeQuiz() {
+      const items = document.querySelectorAll('.quiz-item');
+      let score = 0;
+      let answeredCount = 0;
+
+      items.forEach((item, idx) => {
+        const qName = `q${idx + 1}`;
+        const correct = item.dataset.answer;
+        const selected = item.querySelector(`input[name="${qName}"]:checked`);
+        const feedback = item.querySelector('.feedback');
+
+        item.classList.remove('border-emerald-400', 'bg-emerald-50/40', 'border-rose-400', 'bg-rose-50/40');
+        feedback.classList.remove('hidden', 'text-emerald-700', 'text-rose-700');
+
+        if (!selected) {
+          feedback.textContent = 'يرجى اختيار إجابة لهذا السؤال.';
+          feedback.classList.add('text-rose-700');
+          return;
+        }
+
+        answeredCount++;
+        if (selected.value === correct) {
+          score++;
+          item.classList.add('border-emerald-400', 'bg-emerald-50/40');
+          feedback.textContent = `✓ ${explanations[qName]}`;
+          feedback.classList.add('text-emerald-700');
+        } else {
+          item.classList.add('border-rose-400', 'bg-rose-50/40');
+          feedback.textContent = `✗ إجابة غير دقيقة. ${explanations[qName].replace('صحيح! ', 'التوضيح: ')}`;
+          feedback.classList.add('text-rose-700');
+        }
+      });
+
+      const scoreBadge = document.getElementById('scoreBadge');
+      const scoreValue = document.getElementById('scoreValue');
+      const quizMessage = document.getElementById('quizMessage');
+
+      scoreBadge.classList.remove('hidden');
+      scoreValue.textContent = score;
+
+      if (answeredCount < items.length) {
+        quizMessage.textContent = 'أجب عن جميع الأسئلة للحصول على التقييم الكامل.';
+      } else if (score === 5) {
+        quizMessage.textContent = 'ممتاز! لقد أتقنت جميع مفاهيم درس الفيضانات وإرشادات السلامة.';
+      } else if (score >= 3) {
+        quizMessage.textContent = 'أداء جيّد! راجع التوضيحات أعلاه لتثبيت مكتسباتك.';
+      } else {
+        quizMessage.textContent = 'يُنصح بإعادة قراءة محاور الدرس ثم تكرار المحاولة.';
+      }
+    }
+
+    function resetQuiz() {
+      document.getElementById('quizForm').reset();
+      document.getElementById('scoreBadge').classList.add('hidden');
+      document.getElementById('quizMessage').textContent = '';
+      document.querySelectorAll('.quiz-item').forEach(item => {
+        item.classList.remove('border-emerald-400', 'bg-emerald-50/40', 'border-rose-400', 'bg-rose-50/40');
+        const feedback = item.querySelector('.feedback');
+        feedback.classList.add('hidden');
+        feedback.textContent = '';
+      });
+    }
+  </script>
+</body>
+</html>
